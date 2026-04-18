@@ -4,7 +4,7 @@ function useCurrencyInfo(currency) {
     const [data, setData] = useState({})
     
     useEffect(() => {
-        fetch(`https://api.frankfurter.app/latest?from=${currency}`)
+        fetch(`https://api.frankfurter.dev/latest?from=${currency}`)
             .then((res) => res.json())
             .then((res) => {
                 // Add the base currency with rate 1.0
